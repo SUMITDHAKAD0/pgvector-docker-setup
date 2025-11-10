@@ -8,7 +8,7 @@ This repository provides a **ready-to-use Docker setup** for **PostgreSQL 17** w
 
 ### 1️⃣ Clone the repository
 ```bash
-git clone https://github.com/<your-username>/pgvector-docker-setup.git
+git clone https://github.com/SUMITDHAKAD0/pgvector-docker-setup.git
 cd pgvector-docker-setup
 ```
 
